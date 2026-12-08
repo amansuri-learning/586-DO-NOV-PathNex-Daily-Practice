@@ -1,1 +1,18 @@
+# Day 08 — Daily Progress Report
+Date: 08 December 2026
+
+## Activities
+- Practised Git and GitHub fundamentals.
+- Created and configured a local Git repository.
+- Connected the local repository to GitHub using SSH.
+- Created folders for daily timing and coding practice.
+- Practised Git staging, commits, remote configuration and pushing.
+- Created a separate branch for Day 9 preparation.
+
+## Pending
+- Complete Pull Request and merge workflow.
+- Practise git pull and git fetch.
+- Learn merge conflicts and branch management.
 Day 08: Git practice and DevOps learning
+
+

@@ -1,1 +1,27 @@
-Day 08: Practised Linux and Git commands
+
+
+
+Date: 08 December 2026
+
+# Git Commands Practised
+
+- git init — Initialise a Git repository.
+- git config — Configure Git username and email.
+- git status — Check repository status.
+- git add . — Stage changes.
+- git commit -m — Save changes in Git history.
+- git log --oneline — View commit history.
+- git branch — List branches.
+- git switch -c — Create and switch to a branch.
+- git remote add origin — Connect GitHub remote.
+- git remote -v — Verify remote URLs.
+- git push -u origin main — Push local main branch to GitHub.
+
+
+# Linux Commands Practised
+
+- mkdir — Create directories.
+- touch — Create files.
+- cat — Display file contents.
+- nano — Edit files.
+
