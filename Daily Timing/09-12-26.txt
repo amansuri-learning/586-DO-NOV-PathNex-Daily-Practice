@@ -1,0 +1,23 @@
+# AWS Services Learnt
+ EC2
+ Clound Watch
+ Cloud Front
+ Aurora
+ S3
+ VPC
+
+
+
+# Linux & Git Commands Practised
+
+- mkdir — Create directories.
+- touch — Create files.
+- cat — Display file contents.
+- nano — Edit files.
+Vim
+git add 
+git status
+git switch
+git push
+git pull
+code .
