@@ -1,0 +1,38 @@
+Day11-11-Dec-2026.txt
+
+================================
+What I did today
+================================
+
+Docker
+
+
+1.  Containers
+2. Dockerfile
+3. Images
+4. Docker Engine
+5. Docker Compose
+6. Docker Registry
+7. Networking
+8. Volumes
+9. Docker Swarm and Kubernetes
+10 Benefits of Docker
+
+Common Docker Commands:
+
+• docker build: Builds a Docker image from a Dockerfile.
+• docker run: Runs a container from an image.
+• docker ps: Lists running containers.
+• docker stop: Stops a running container.
+• docker rm: Removes a stopped container.
+• docker pull: Pulls an image from a registry.
+• docker push: Pushes an image to a registry.
+
+
+================================
+Tomorrow's Tasks
+================================
+
+Kubernetes
+
+
