@@ -1,0 +1,53 @@
+Day12-12-Dec-2026.txt
+
+================================
+What I did today
+================================
+
+Kubernetes
+
+
+1.  Kubernetes Architecture and Components:
+
+   Control Plane (Master Node)
+   API Server (kube-apiserver)
+
+2  Worker Nodes
+
+Kubelet
+Kube Proxy
+Container Runtime
+Pods
+
+
+3 Other Key Kubernetes Concepts
+
+Namespaces
+Services
+
+4 Service Types In Kubernetes
+
+ClusterIP (Default)
+NodePort
+LoadBalancer
+ExternalName
+Headless Service (special case of ClusterIP with None)
+
+ClusterIP (Default)
+NodePort
+LoadBalancer
+ExternalName
+Headless Service (special case of ClusterIP with None)
+
+
+
+
+================================
+Tomorrow's Tasks
+================================
+
+Kubernetes Practical
+
+
+
+
