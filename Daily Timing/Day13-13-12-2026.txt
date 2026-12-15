@@ -1,0 +1,20 @@
+# Day 13
+
+# Date: 13/12/2026
+
+# KUBERNETES - Day 2:
+
+Setting up and managing an Amazon EKS cluster in real-world cloud environments
+
+Covering pricing, networking, security, and workload behavior
+
+EKS Cluster & Pricing
+
+Add-Ons & Upgrades: Covers optional add-ons like CoreDNS, kube-proxy, and EBS CSI drivers
+
+Access, Credentials & Security
+
+Nodes & Workloads
+
+
+1
