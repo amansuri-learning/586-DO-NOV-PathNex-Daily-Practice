@@ -1,0 +1,23 @@
+# Day 14
+
+# Date: 14/12/2026
+
+# KUBERNETES - Day 3:
+
+We used Terraform to provision and manage cluster resources
+
+Todays Session Covered: 
+
+Cluster Autoscaler
+DaemonSets 
+Deployments
+StatefulSets paired with a Headless Service 
+EBS storage for sequential, persistent workloads
+
+
+Automation and Scaling
+
+Stateful Workloads and Storage: Shows how a StatefulSet with a Headless Service
+
+
+Scheduling Controls: Explains matching labels and selectors, using affinity and anti-affinity 
