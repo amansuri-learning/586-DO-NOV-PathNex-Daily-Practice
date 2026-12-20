@@ -1,0 +1,15 @@
+# Day 16
+
+# Date: 16-12-2026
+
+# Learnt about Variables & Terraform Setup
+
+# Cluster Access and KubeConfig command
+
+# Services, Istio & Ingress Routing
+
+# Probes & Node Scheduling
+
+# Cover startup, liveness, and readiness probes
+
+
