@@ -1,0 +1,13 @@
+# Day 20
+
+# Date: 20-12-2026
+
+# Networking and IP Address
+
+# Learnt about IPv4 & Private vs. Public IPs
+
+# CIDR & Subnetting Basics
+
+# Cloud IP Reservations & Security
+
+
