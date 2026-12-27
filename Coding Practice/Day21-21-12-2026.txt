@@ -1,0 +1,12 @@
+# Day 21
+
+# Date: 21-12-2026
+
+# Terraform Day 2:
+
+# Initialization, Providers & Lock Files
+# Remote State & State Locking
+# Local & Remote Modules
+# State Recovery & Inspection
+# Lifecycle Blocks, Drift & Best Practices
+
