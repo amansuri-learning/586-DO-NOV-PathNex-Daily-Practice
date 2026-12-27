@@ -1,0 +1,12 @@
+
+# Date: 22-12-2026
+
+# Ancible Automation
+
+
+
+# Configuration Management vs. Infrastructure
+# Architecture & Core Components
+# Hands-On Automation & Troubleshooting
+
+
